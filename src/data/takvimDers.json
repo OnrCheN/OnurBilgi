@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "baslik": "React Native",
+    "aciklama": "Mobil uygulama geliştirme",
+    "icon": "react",
+    "buttonRenk": "#61DBFB",
+    "tarih": "15.11.2025",
+    "tip": "Yüz Yüze",
+    "telefon": "05321234567"
+  },
+  {
+    "id": "2",
+    "baslik": "C# ile Backend",
+    "aciklama": "API geliştirme temelleri",
+    "icon": "server",
+    "buttonRenk": "#4a90e2",
+    "tarih": "20.11.2025",
+    "tip": "Online",
+    "telefon": "05327654321"
+  },
+  {
+    "id": "3",
+    "baslik": "SQL Eğitimi",
+    "aciklama": "Veritabanı sorgulama ve yönetim",
+    "icon": "database",
+    "buttonRenk": "#27ae60",
+    "tarih": "25.11.2025",
+    "tip": "Yüz Yüze",
+    "telefon": "05329876543"
+  },
+  {
+    "id": "4",
+    "baslik": "Java Başlangıç",
+    "aciklama": "OOP mantığı ve temel Java",
+    "icon": "language-java",
+    "buttonRenk": "#f39c12",
+    "tarih": "01.12.2025",
+    "tip": "Online",
+    "telefon": "05323456789"
+  },
+  {
+    "id": "5",
+    "baslik": "Web Tasarım",
+    "aciklama": "HTML, CSS, JS ile giriş",
+    "icon": "web",
+    "buttonRenk": "#8e44ad",
+    "tarih": "05.12.2025",
+    "tip": "Online",
+    "telefon": "05326543210"
+  }
+]
